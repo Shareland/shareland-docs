@@ -49,11 +49,12 @@ Once the transfer completes (usually within a few minutes):
 
 ### Sent funds on the wrong network
 
-If you accidentally sent USDC on Ethereum mainnet, Arbitrum, or another network instead of Base:
+Shareland only works with USDC on the **Base** network. USDC sent on any other network (for example Ethereum, Arbitrum, or Solana) will not show up in your Shareland balance.
 
-1. **Don't panic** — your funds are not lost, they're just on a different network
-2. Send them back to your exchange account (on the network you used)
-3. Re-send from the exchange, this time selecting **Base** as the network
+- **If you sent it to a wallet you connected yourself** (for example MetaMask), the USDC is in that wallet on the network you used. Open that wallet, switch to that network, and move it from there.
+- **If you signed in with email, Google, or Apple**, don't send anything else to that address on that network. Contact us on [Discord](https://discord.gg/5njaDH5y39) with the network you used and the transaction link, and we'll look at your case.
+
+Before every transfer, check that **Base** is selected as the network.
 
 ### Sent the wrong token
 
@@ -79,8 +80,8 @@ If your transfer completed but your balance isn't showing in Shareland:
   <Accordion title="Which wallets are supported?">
     Any Web3 wallet that supports the Base network: MetaMask, Coinbase Wallet, Rainbow, or any WalletConnect-compatible wallet.
   </Accordion>
-  <Accordion title="Can I use a Coinbase account directly?">
-    You need a self-custody wallet (like Coinbase Wallet, not your Coinbase exchange account). Withdraw from Coinbase to your Coinbase Wallet on the Base network, then connect that wallet to Shareland.
+  <Accordion title="Can I send USDC from Coinbase or another exchange?">
+    Yes. In Shareland, open **Add funds**, choose the option to send USDC, and copy your address. In your exchange, withdraw USDC to that address and choose the **Base** network. Check that your exchange supports Base before you send. You don't need a separate wallet.
   </Accordion>
 </AccordionGroup>
 

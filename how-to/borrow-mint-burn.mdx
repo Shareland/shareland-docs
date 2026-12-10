@@ -1,9 +1,18 @@
 ---
 title: Borrow, Mint, and Burn
-description: How to mint (borrow) tokens against collateral and burn them to close positions.
+description: How to put up USDC collateral to mint SQFT tokens, and burn them to get your collateral back. Minting is the first step of going short.
 ---
 
-On Shareland, "borrowing" and "minting" refer to the same action: creating new SQFT tokens by locking collateral.
+On Shareland, **Borrow** means minting: you put up USDC as collateral to mint new SQFT tokens. It is not a loan of USDC, and it is not leverage.
+
+Minting is the first step of going short:
+
+1. **Mint:** put up USDC collateral and mint SQFT tokens.
+2. **Sell:** sell the tokens you minted.
+3. **Buy back:** if the price drops, buy the same number of tokens back for less.
+4. **Burn:** burn those tokens to get your collateral back.
+
+You keep the difference between the price you sold at and the price you bought back at, minus fees. If the price rises instead, buying the tokens back costs more than you sold them for, and you lose the difference.
 
 ## How to Mint (Borrow)
 
@@ -11,9 +20,9 @@ On Shareland, "borrowing" and "minting" refer to the same action: creating new S
 
 From the exchange, click any market card to open the detail panel.
 
-### Step 2: Open the Borrow tab
+### Step 2: Open Borrow
 
-In the action panel, click **Trade** then select the **Borrow** tab.
+On the market page, turn on **Advanced Mode**, then select **Borrow**.
 
 ### Step 3: Enter your collateral and mint amount
 
@@ -25,9 +34,9 @@ Review the details and confirm. The protocol locks your USDC and issues new SQFT
 
 ## How to Burn (Close a Position)
 
-### Step 1: Open the Borrow tab
+### Step 1: Open Borrow
 
-Navigate to the market where you have an open mint position and open the **Borrow** tab.
+Open the market where you have a mint position, turn on **Advanced Mode**, and select **Borrow**.
 
 ### Step 2: Select Burn
 
@@ -37,7 +46,6 @@ Choose the amount of SQFT tokens you want to burn (return to the protocol).
 
 Review and confirm. The protocol burns your SQFT tokens and releases the corresponding USDC collateral back to your wallet.
 
-If the SQFT price has dropped since you minted, you can buy back the tokens for less than you sold them for, keeping the difference as profit (shorting).
 
 ## Collateralization & Liquidation
 
