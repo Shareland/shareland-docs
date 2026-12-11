@@ -7,7 +7,7 @@ The Shareland oracle publishes a reference price per square foot for each market
 
 ## Price updates
 
-The oracle publishes an updated price for each market **once a day**. Each price is written to the oracle contract on Base, so you can check it on-chain.
+The oracle publishes an updated price for each market **once a day**. Each price is written to the oracle contracts on Base, so you can check it on-chain.
 
 ## Market halts
 
@@ -19,7 +19,7 @@ Trading resumes when the market is unpaused.
 
 ## Oracle vs. Market Price
 
-The **Oracle Price** represents the true underlying value of the real estate per square foot based on transaction data. The **Market Price** is what buyers and sellers are currently trading at on the Shareland exchange.
+The **Oracle Price** is the reference price per square foot for the market's real estate, based on transaction data. The **Market Price** is what buyers and sellers are currently trading at on the Shareland exchange.
 
 Key differences:
 
@@ -38,12 +38,7 @@ This protects you from short-term market manipulation or liquidity crunches on t
 
 ## Methodology
 
-Shareland's oracle methodology was developed in collaboration with **Dr. Susan Wachter** (Wharton School) and **Dr. Andrey Pavlov** (Simon Fraser University). The approach uses academically validated regression models for neighborhood-level real estate pricing, adapted from peer-reviewed research on housing price indices.
-
-The core model is a **repeat-sales index** similar to the Case-Shiller methodology, but enhanced with:
-- Geographic clustering algorithms to define micro-market boundaries
-- Hedonic regression adjustments for property characteristics (sqft, bed/bath, lot size)
-- Time-weighted smoothing to reduce noise from sparse transaction data
+Shareland's oracle methodology was developed in collaboration with **Dr. Susan Wachter** (Wharton School) and **Dr. Andrey Pavlov** (Simon Fraser University), drawing on their research on housing price indices.
 
 ### On-chain verification
 
